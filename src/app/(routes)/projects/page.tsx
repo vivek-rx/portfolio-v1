@@ -20,7 +20,7 @@ const projects = [
     id: "G.B. Rathi Maheshwari Alumni Connect",
     title: "S.S.G.B. Rathi Maheshwari Alumni Connect",
     description: "Official Alumni network for Shri GB Rathi Maheshwari Hostel, Pune — connecting alumni & current students for mentorship, guidance, and community.",
-    href: "https://github.com/vivek-rx/sgbrmh-alumni-connect",
+    href: "https://sgbrmh-alumni-connect.netlify.app/",
   },
   {
     id: "modbus",

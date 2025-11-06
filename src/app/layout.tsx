@@ -69,7 +69,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning className={`${diaType.variable} ${ppModwest.variable}`}>
       <body
         className={`antialiased min-h-screen`}
-        cz-shortcut-listen={"true"}
+        suppressHydrationWarning
       >
         <ScrollToCenter />
         {children}
